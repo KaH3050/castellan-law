@@ -1,0 +1,8 @@
+{
+  // Castellan Law (demo da KYNEX, plano Landing Page): site estático desta pasta.
+  "name": "castellan-law",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "."
+  }
+}
